@@ -1,0 +1,9 @@
+/home/xudq/code/qt/testQPainter/build/unknown-Debug/CMakeFiles/testQPainter.dir
+/home/xudq/code/qt/testQPainter/build/unknown-Debug/CMakeFiles/edit_cache.dir
+/home/xudq/code/qt/testQPainter/build/unknown-Debug/CMakeFiles/rebuild_cache.dir
+/home/xudq/code/qt/testQPainter/build/unknown-Debug/CMakeFiles/list_install_components.dir
+/home/xudq/code/qt/testQPainter/build/unknown-Debug/CMakeFiles/install.dir
+/home/xudq/code/qt/testQPainter/build/unknown-Debug/CMakeFiles/install/local.dir
+/home/xudq/code/qt/testQPainter/build/unknown-Debug/CMakeFiles/install/strip.dir
+/home/xudq/code/qt/testQPainter/build/unknown-Debug/CMakeFiles/testQPainter_autogen_timestamp_deps.dir
+/home/xudq/code/qt/testQPainter/build/unknown-Debug/CMakeFiles/testQPainter_autogen.dir
