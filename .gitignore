@@ -1,0 +1,98 @@
+# ==============================
+# Qt Creator
+# ==============================
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qmlproject.user
+*.creator.user
+*.creator.user.*
+*.autosave
+*.user
+*.user.*
+
+# Qt Creator session
+*.creator
+*.files
+*.includes
+
+# ==============================
+# Build directories
+# ==============================
+build/
+cmake-build-*/
+out/
+debug/
+release/
+
+# qmake generated files
+Makefile
+Makefile.*
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+*.app/
+
+# ==============================
+# CMake
+# ==============================
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+CTestTestfile.cmake
+Testing/
+
+# ==============================
+# Qt generated files
+# ==============================
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.moc
+
+# ==============================
+# Qt runtime / cache
+# ==============================
+.qmlcache/
+.qt/
+*.qmlc
+*.jsc
+
+# ==============================
+# IDE
+# ==============================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ==============================
+# OS
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Logs
+# ==============================
+*.log
+
+# ==============================
+# Temporary files
+# ==============================
+*.tmp
+*.bak
+*.orig
+*.rej
+*.cache
+*.pid
+*.lock
