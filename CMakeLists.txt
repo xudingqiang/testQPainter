@@ -13,15 +13,17 @@ find_package(QT NAMES Qt6 Qt5 REQUIRED COMPONENTS Widgets)
 find_package(Qt${QT_VERSION_MAJOR} REQUIRED COMPONENTS Widgets)
 
 set(PROJECT_SOURCES
-    CanvasWidget.cpp
-
-
+    # CanvasWidget.cpp
+    #functionplotwidget.cpp
+    CubicBezierWidget.cpp
 )
 
 if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
     qt_add_executable(testQPainter
         MANUAL_FINALIZATION
         ${PROJECT_SOURCES}
+        functionplotwidget.h functionplotwidget.cpp
+        CubicBezierWidget.cpp
     )
 # Define target properties for Android with Qt 6 as:
 #    set_property(TARGET testQPainter APPEND PROPERTY QT_ANDROID_PACKAGE_SOURCE_DIR
