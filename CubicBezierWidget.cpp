@@ -188,9 +188,9 @@ private:
     int m_hoverIndex{-1};
 };
 
-int main(int argc, char *argv[]) {
-    QApplication app(argc, argv);
-    CubicBezierWidget w;
-    w.show();
-    return app.exec();
-}
+// int main(int argc, char *argv[]) {
+//     QApplication app(argc, argv);
+//     CubicBezierWidget w;
+//     w.show();
+//     return app.exec();
+// }
