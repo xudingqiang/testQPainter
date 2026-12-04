@@ -84,8 +84,19 @@ protected:
         // 4. 绘制下半部分：频域振幅谱（FFT / DFT 柱状图）
         drawFrequencySpectrum(painter, QRectF(36, topAreaHeight + 24, width() - 72, height() - topAreaHeight - 44));
 
+        QPen pen ;
+        pen.setColor(QColor(100,200,100));
+
+
+        QFont font ;
+        font.setBold(true);
+        font.setItalic(true);
+        font.setPointSize(16);
+
         // 5. 顶部状态栏提示
-        painter.setPen(QColor("#e6edf3"));
+        painter.setPen(pen);
+        painter.setFont(font);
+
         QString name = (m_signalType == SquareWave) ? "方波 (Square)"
                        : (m_signalType == SawtoothWave) ? "锯齿波 (Sawtooth)"
                                                         : "三频正弦复合波";
@@ -268,9 +279,9 @@ private:
     std::deque<double> m_waveHistory;
 };
 
-int main(int argc, char *argv[]) {
-    QApplication app(argc, argv);
-    FourierVisualizerWidget w;
-    w.show();
-    return app.exec();
-}
+// int main(int argc, char *argv[]) {
+//     QApplication app(argc, argv);
+//     FourierVisualizerWidget w;
+//     w.show();
+//     return app.exec();
+// }

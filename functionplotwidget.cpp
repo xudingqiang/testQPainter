@@ -105,6 +105,8 @@ protected:
         drawGridLines(painter, xMin, xMax, yMin, yMax, minorStep, QColor("#1e2430"), 1.0);
         drawGridLines(painter, xMin, xMax, yMin, yMax, majorStep, QColor("#2c3545"), 1.0);
 
+        QPen pen ;
+
         // 3. 绘制 X 轴与 Y 轴（x = 0, y = 0）
         painter.setPen(QPen(QColor("#8b949e"), 1.6));
         if (m_origin.y() >= 0 && m_origin.y() <= height()) {

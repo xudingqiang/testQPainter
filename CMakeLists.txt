@@ -16,7 +16,8 @@ set(PROJECT_SOURCES
     # CanvasWidget.cpp
     #functionplotwidget.cpp
     #CubicBezierWidget.cpp
-    FourierVisualizerWidget.cpp
+    # FourierVisualizerWidget.cpp
+    QTest.cpp
 )
 
 if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
@@ -26,6 +27,8 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         functionplotwidget.h functionplotwidget.cpp
         CubicBezierWidget.cpp
         FourierVisualizerWidget.cpp
+        QTest.cpp
+        resources.qrc
     )
 # Define target properties for Android with Qt 6 as:
 #    set_property(TARGET testQPainter APPEND PROPERTY QT_ANDROID_PACKAGE_SOURCE_DIR

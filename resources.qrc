@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/img">
+        <file>icon_wifi_limit.png</file>
+    </qresource>
+</RCC>
